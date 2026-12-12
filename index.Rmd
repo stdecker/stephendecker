@@ -1,5 +1,5 @@
 ---
-title: "<b>Stephen Decker, Ph.D., ACSM-RCEP</b>"
+title: "<b>Stephen Decker, Ph.D., ACSM-CEP</b>"
 output: 
   flexdashboard::flex_dashboard:
     orientation: rows
@@ -66,7 +66,7 @@ knitr::include_graphics("data/images/Stephen_Decker.png")
 
 #### About Me
 
-I joined the Funai lab in March 2023 as a Postdoctoral Research Associate in the Molecular Medicine Program at the University of Utah, focusing on understanding X-linked Alport Syndrome - a rare hereditary condition that results in the loss of glomerular, ocular, and cochlear basement membranes and premature kidney failure. I received my Ph.D. in Kinesiology with an emphasis in Human Physiology at the University of Massachusetts Amherst. [My dissertation work](https://stdecker.github.io/Dissertation_Dashboard/) focused on the direct effects of cigarette smoke on mitochondrial function in muscle, heart, and vascular tissues. In my free time, I enjoys exploring the natural beauty of Utah with my wife, Rachel, and his daughters, Allie and Kyra, trail running, smoking my family-favorite BBQ brisket and ribs, watching/playing baseball, and traveling/visiting my family back home in Houston, TX.
+I am an Instructor of Human Physiology in the Department of Biology at the University of Utah and the Director of Clinical Development at Octavian Solutions. From March 2023 to June 2026, I was a Postdoctoral Research Associate in the Funai lab in the Molecular Medicine Program at the University of Utah, focusing on understanding X-linked Alport Syndrome - a rare hereditary condition that results in the loss of glomerular, ocular, and cochlear basement membranes and premature kidney failure. I received my Ph.D. in Kinesiology with an emphasis in Human Physiology at the University of Massachusetts Amherst. [My dissertation work](https://stdecker.github.io/Dissertation_Dashboard/) focused on the direct effects of cigarette smoke on mitochondrial function in muscle, heart, and vascular tissues. In my free time, I enjoys exploring the natural beauty of Utah with my wife, Rachel, and his daughters, Allie and Kyra, trail running, smoking my family-favorite BBQ brisket and ribs, watching/playing baseball, and traveling/visiting my family back home in Houston, TX.
 
 ## Row
 
@@ -174,6 +174,55 @@ flextable::flextable(coa_list[c(1:3, 6, 5)]) |>
 # Talks
 
 ###
+
+#### Novel Humanized X-Linked Alport Syndrome Missense Variants Induce ER Stress and Early Glomerular Dysfunction
+
+American Society for Matrix Biology Biannual Meeting
+
+Baltimore, Maryland
+
+2025
+
+
+
+#### Novel Humanized X-Linked Alport Syndrome Missense Variants Induce ER Stress and Early Glomerular Dysfunction
+
+American Society of Nephrology
+
+Houston, Texas
+
+2025
+
+
+
+#### Novel Humanized X-Linked Alport Syndrome Missense Variants Induce ER Stress and Early Glomerular Dysfunction
+
+Center for Metabolic Health Annual Retreat
+
+Salt Lake City, Utah
+
+2025
+
+
+
+#### A Novel Approach for Assessing Mitochondrial Respiration in Freshly Isolated Glomerular and Tubular Fractions from Whole Mouse Kidney
+
+Nephrology Conference, Division of Nephrology and Hypertension, University of Utah School of Medicine
+
+Salt Lake City, Utah
+
+2024
+
+
+
+#### Developing a Novel Mouse Model of X-Linked Alport Syndrome (XLAS)
+
+Research in Progress, University of Utah Department of Nutrition and Integrative Physiology
+
+Salt Lake City, Utah
+
+2024
+
 
 #### Connecting the Dots of the Power Grid: Assessing mitochondrial membrane potential and ADP/ATP translocase activity in permeabilized skeletal muscle fiber bundles
 
