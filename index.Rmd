@@ -52,7 +52,7 @@ knitr::include_graphics("data/images/Stephen_Decker.png")
 <br>
 `r fontawesome::fa("twitter")` [<span style="color:#333333">@decker_st</span>](https://twitter.com/decker_st)
 <br>
-`r fontawesome::fa("github")` [<span style="color:#333333">stdecker</span>](https://github.com/sdecker4)
+`r fontawesome::fa("github")` [<span style="color:#333333">stdecker</span>](https://github.com/stdecker)
 <br>
 `r icons::academicons("google-scholar")` [<span style="color:#333333">Google Scholar</span>](https://scholar.google.com/citations?user=NVkoEucAAAAJ&hl=en)
 <br>
@@ -66,7 +66,7 @@ knitr::include_graphics("data/images/Stephen_Decker.png")
 
 #### About Me
 
-I am an Instructor of Human Physiology in the Department of Biology at the University of Utah and the Director of Clinical Development at Octavian Solutions. From March 2023 to June 2026, I was a Postdoctoral Research Associate in the Funai lab in the Molecular Medicine Program at the University of Utah, focusing on understanding X-linked Alport Syndrome - a rare hereditary condition that results in the loss of glomerular, ocular, and cochlear basement membranes and premature kidney failure. I received my Ph.D. in Kinesiology with an emphasis in Human Physiology at the University of Massachusetts Amherst. [My dissertation work](https://stdecker.github.io/Dissertation_Dashboard/) focused on the direct effects of cigarette smoke on mitochondrial function in muscle, heart, and vascular tissues. In my free time, I enjoys exploring the natural beauty of Utah with my wife, Rachel, and his daughters, Allie and Kyra, trail running, smoking my family-favorite BBQ brisket and ribs, watching/playing baseball, and traveling/visiting my family back home in Houston, TX.
+I am an Instructor of Human Physiology in the Department of Biology at the University of Utah and the Director of Clinical Development at Octavian Solutions. From March 2023 to June 2026, I was a Postdoctoral Research Associate in the Funai lab in the Molecular Medicine Program at the University of Utah, focusing on understanding X-linked Alport Syndrome - a rare hereditary condition that results in the loss of glomerular, ocular, and cochlear basement membranes and premature kidney failure. I received my Ph.D. in Kinesiology with an emphasis in Human Physiology at the University of Massachusetts Amherst. [My dissertation work](https://stdecker.github.io/Dissertation_Dashboard/) focused on the direct effects of cigarette smoke on mitochondrial function in muscle, heart, and vascular tissues. In my free time, I enjoy exploring the natural beauty of Utah with my wife, Rachel, and my daughters, Allie and Kyra, trail running, smoking my family-favorite BBQ brisket and ribs, watching/playing baseball, and traveling/visiting my family back home in Houston, TX.
 
 ## Row
 
